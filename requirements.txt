@@ -1,0 +1,12 @@
+# Python dependent variables
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# Langchain
+langchain
+langchain-core
+langchain-openai
+langsmith
+tiktoken
